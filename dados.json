@@ -1,0 +1,12 @@
+[
+  {
+    "nome": "Flavio",
+    "idade": 43,
+    "profissão": "professor"
+  },
+  {
+    "nome": "Lucas",
+    "idade": 30,
+    "profissão": "bancario"
+  }
+]
